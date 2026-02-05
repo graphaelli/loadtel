@@ -50,7 +50,7 @@ jobs:
     name: Load
     needs:
       - determine-collector-version
-    uses: graphaelli/loadtel/.github/workflows/single-existing-project.yml@main
+    uses: gizas/loadtel/.github/workflows/single-existing-project.yml@main
     with:
       output_type: elasticsearch
       duration: ${{ inputs.duration }}
